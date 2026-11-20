@@ -42,7 +42,7 @@ The objective was to validate UI/UX behavior, map navigation controls, address s
 ## 📸 Visual Bug Evidence (Screenshots)
 
 ### BR10 — Address fields disappearing in Fullscreen mode
-![BR10 Fullscreen Bug](bug-br10-fullscreen-missing-fields.png)
+![BR10 Fullscreen Bug](bug-br10-fullscreen-missing-fields.png.png)
 
 ### BR8 — Address field failing to clear properly
 ![BR8 Clear Button Bug](bug-br8-clear-button-issue.png)
