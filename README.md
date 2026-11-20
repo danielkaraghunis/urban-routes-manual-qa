@@ -47,4 +47,4 @@ The objective was to validate UI/UX behavior, map navigation controls, address s
 ---
 
 ## 📂 Repository Files
-- `Urban_Routes_Test_Cases_and_Bug_Reports.xlsx` — Complete test suite (`CASO-1`–`CASO-24`) and full bug report log (`BR1`–`BR14`).
+- `Github_Urban_Routes_Test_Cases_and_Bug_Reports.xlsx` — Complete test suite (`CASO-1`–`CASO-24`) and full bug report log (`BR1`–`BR14`).
