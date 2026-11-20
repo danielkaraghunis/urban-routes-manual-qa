@@ -39,6 +39,19 @@ The objective was to validate UI/UX behavior, map navigation controls, address s
 
 ---
 
+## 📸 Visual Bug Evidence (Screenshots)
+
+### BR10 — Address fields disappearing in Fullscreen mode
+![BR10 Fullscreen Bug](bug-br10-fullscreen-missing-fields.png)
+
+### BR8 — Address field failing to clear properly
+![BR8 Clear Button Bug](bug-br8-clear-button-issue.png)
+
+### BR13 — Information popup missing close (X) button
+![BR13 Popup Bug](bug-br13-popup-missing-close.png)
+
+---
+
 ## 🛠️ Tools & Skills Applied
 - **Test Design & Execution:** Positive/negative functional testing, UI/UX verification, boundary & state checks.
 - **Defect Management:** Structured Bug Reporting (Title, Preconditions, Steps to Reproduce, Expected vs. Actual Results, Priority/Severity triage).
