@@ -1,3 +1,5 @@
+> 📦 Projeto movido para o portfólio: https://github.com/danielkaraghunis/qa-portfolio-tripleten
+
 # 🗺️ Urban Routes — Manual QA Testing & Bug Reporting Portfolio
 
 ## 📋 Project Overview
